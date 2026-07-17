@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css?family=Geist:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Geist', sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 65px auto;
+    display: flex;
+    gap: 20px;
+}
+
+
+.form, .content{
+    flex: 1;
+    border: solid 1px black;
+    padding: 24px 32px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form__wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+
+.form__input{
+    padding: 8px 12px;
+}
+
+.form__btn{
+    padding: 12px;
+    background-color: black;
+    border: none;
+    color: white;
+    font-weight: 500;
+}
+
+.form__input:focus{
+    outline: none;
+}

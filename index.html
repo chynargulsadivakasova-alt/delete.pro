@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./main.css" />
+    </head>
+    <body>
+        
+        <main class="container">
+            <form class="form" id="form" method="post">
+                <div class="form__wrapper">
+                    <label class="form__label" for="form-title">
+                        Название машины
+                    </label>
+                    <input class="form__input" type="text" id="form-title" />
+                </div>
+                <div class="form__wrapper">
+                    <label class="form__label" for="form-color">
+                        Цвет машины
+                    </label>
+                    <input class="form__input" type="text" id="form-color" />
+                </div>
+                <div class="form__wrapper">
+                    <label class="form__label" for="form-price">
+                        Цена машины
+                    </label>
+                    <input class="form__input" type="text" id="form-price" />
+                </div>
+                <div class="form__wrapper">
+                    <label class="form__label" for="form-description">
+                        Описание машины
+                    </label>
+                    <input
+                        class="form__input"
+                        type="text"
+                        id="form-description"
+                    />
+                </div>
+                <button class="form__btn" type="submit" id="form-btn">
+                    Создать
+                </button>
+            </form>
+            <section id="content" class="content">
+            </section>
+        </main>
+
+        <script src="./main.js"></script>
+    </body>
+</html>

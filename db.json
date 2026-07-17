@@ -1,0 +1,50 @@
+{
+  "cars": [
+    {
+      "id": "VA22j0OCgT8"
+    },
+    {
+      "title": "Aston Martin DBS",
+      "description": "Очень дорогая машина",
+      "price": "1999",
+      "color": "цвеь",
+      "id": "afNx5fwjDvo"
+    },
+    {
+      "title": "Aston Martin DBS",
+      "description": "Очень дорогая машина",
+      "price": "1999",
+      "color": "цвеь",
+      "id": "rWrn8j9ak-w"
+    },
+    {
+      "title": "Aston Martin DBS",
+      "description": "Очень дорогая машина",
+      "price": "1999",
+      "color": "цвеь",
+      "id": "r9bBY7qwAXk"
+    },
+    {
+      "title": "Aston Martin DBS",
+      "description": "Очень дорогая машина",
+      "price": "1999",
+      "color": "цвеь",
+      "id": "bh67h91XuYU"
+    },
+    {
+      "title": "Aston Martin DBS",
+      "description": "Очень дорогая машина",
+      "price": "1999",
+      "color": "цвеь",
+      "id": "Cqo92SNqmyc"
+    },
+    {
+      "title": "",
+      "description": "",
+      "price": "",
+      "color": "",
+      "id": "pmh80q92n7A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
